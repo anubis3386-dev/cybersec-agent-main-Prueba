@@ -1,0 +1,7 @@
+Estuve probando el programa y funciona, pero noté algunas cosas que podrían mejorarse
+
+Hay un bug donde se abren ventanas de CMD constantemente mientras el programa está funcionando y termina siendo bastante molesto
+
+También sentí que algunos tiempos de carga o respuesta son un poco lentos
+
+Y la interfaz necesita algunos ajustes visuales porque ciertos números y elementos se cortan o no se alcanzan a ver completos
